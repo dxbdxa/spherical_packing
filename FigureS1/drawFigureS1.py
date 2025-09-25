@@ -142,8 +142,4 @@ if __name__ == "__main__":
     draw_figure.draw_figurea()
 
     # Save figure with high resolution
-<<<<<<< HEAD:Figure1/drawFigureS1.py
-    plt.savefig("Figure1/figureS1.png", dpi=600)
-=======
     plt.savefig("FigureS1/figureS1.png", dpi=600)
->>>>>>> develop:FigureS1/drawFigureS1.py
